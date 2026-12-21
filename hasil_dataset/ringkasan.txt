@@ -1,0 +1,29 @@
+HASIL DETEKSI KERUSAKAN DAUN MANGGA (DATASET)
+================================================
+
+Total gambar diproses : 2000
+Daun terdeteksi       : 1965
+Daun TIDAK terdeteksi : 35 (tidak dihitung dalam evaluasi)
+
+Statistik persentase kerusakan per kelas:
+  Kelas                  Jumlah   Rata2 %    Min %   Maks %
+  Bacterial_Blight          466     13.60     0.03    71.32
+  Healthy                   500      0.10     0.00     3.66
+  Red_Rust                  500      1.48     0.17     5.05
+  Sooty_Mould               499     13.39     0.49    62.45
+
+Ambang dicari otomatis dari data latih (1375 gambar): 0.5%
+(kerusakan >= 0.5% -> diprediksi SAKIT)
+
+Evaluasi DATA UJI (590 gambar):
+  Akurasi : 96.27%
+  Presisi : 99.29%
+  Recall  : 95.68%
+  F1-score: 97.45%
+  Confusion matrix (baris = aktual, kolom = prediksi):
+                 Pred Sehat  Pred Sakit
+    Aktual Sehat        147           3
+    Aktual Sakit         19         421
+
+Grafik distribusi : hasil_dataset\distribusi.png
+Hasil per gambar  : hasil_dataset\hasil.csv

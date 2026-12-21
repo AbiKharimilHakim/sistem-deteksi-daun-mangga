@@ -1,0 +1,20 @@
+PETUNJUK MENGISI DATASET
+========================
+
+Salin isi tiap folder dataset ke subfolder dengan nama yang sama:
+
+  Healthy/            -> daun SEHAT                 (500 foto)
+  Bacterial_Blight/   -> hawar bakteri              (500 foto)
+  Red_Rust/           -> karat merah                (500 foto)
+  Sooty_Mould/        -> jamur jelaga hitam         (500 foto)
+
+Semua folder selain "Healthy" dianggap daun SAKIT saat evaluasi.
+Nama folder menjadi nama kelas; folder kelas baru boleh ditambahkan.
+
+Folder ../mask_gt (opsional):
+  Masker hitam-putih area rusak (putih = rusak), nama file sama dengan fotonya.
+  Contoh: dataset/Red_Rust/daun01.jpg  ->  mask_gt/daun01.png
+
+Menjalankan:
+  .venv\Scripts\python.exe deteksi_dataset.py --dataset dataset
+  .venv\Scripts\python.exe deteksi_dataset.py --dataset dataset --mask-gt mask_gt
